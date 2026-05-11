@@ -50,7 +50,7 @@
     "zustand": "^4.4.1"
   },
   "scripts": {
-    "server": "node server",
+    "server": "set PORT=4001 && node server",
     "start": "npm-run-all --parallel server client ",
     "dev": "npm-run-all --parallel server client",
     "client": "react-scripts start",
